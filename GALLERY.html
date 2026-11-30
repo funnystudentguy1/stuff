@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<Head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<Title>Gallery</Title>
+<link rel="icon" type="image/png" href="pictures.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bitcount+Single:wght@100..900&family=Geist+Pixel&display=swap" rel="stylesheet">
+
+<style>
+* {
+	box-sizing: border-box;
+}
+
+header {
+  	background-image: url("ONESHOT.jpg");
+	background-position center;
+  	background-repeat: no-repeat;
+	background-color: #9DACFF;
+	background-size: 100%;
+	border-style: inset;
+	border-color: #612430;
+	
+  	color: #fff;
+  	padding: 20px 12px;
+ 	text-align: center;
+	
+	h1 {
+	font-family: "Bitcount Single", Roboto, sans-serif;
+	}
+
+	img {
+  	border: 5px solid #612430;
+	}
+}
+
+body {
+	background-image: url("funstars.gif");
+	background-size: cover;
+     	background-color: black;
+	background-position: center;
+	background-repeat:no-repeat;
+     	background-attachment: fixed;
+	min-height: 100vh;
+	font-family: "Courier New", Roboto, sans-serif;
+	
+	#imgbody1{
+	display: block;
+	border: 2px solid #612430;
+	margin: auto;
+	width: 70%;
+	}
+	
+	#pbody1{
+	text-align: center;
+	font-size: 18px;
+	}
+}
+
+.funthing {
+	margin-top: 10px;
+	background: #9DACFF;
+	border-style: inset;
+
+	text-align: center;
+	font-size: 14px;
+	font-color: #612430;
+ 	padding: 0px 0px 0px 24px;
+	display: flow-root;
+}
+
+.floating {
+      	display: inline-block;
+   	animation: float 3s ease-in-out infinite;
+   	 }
+
+    	@keyframes float {
+      	0%, 100% {
+        	transform: translateY(10px);
+      	}
+      	50% {
+        	transform: translateY(-10px);
+	}
+}
+
+.scroll1 {
+	margin-left: 1376px;
+	background: #D3D3D3;
+	border-style: outset;
+	width: 22px;
+	height: 454px;
+	top: 245px;
+	position: absolute;
+}
+
+.scroll2 {
+	margin-left: 1376px;
+	background: #D3D3D3;
+	border-style: outset;
+	width: 22px;
+	height: 457px;
+	top: 785px;
+	position: absolute;
+}
+
+.sidemenu {
+  	position: absolute;
+	top: 460px;
+	left: 8px;
+	width: 360px;
+	border: outset;
+	padding: 8px 16px;
+	background: #91B86B;
+}
+
+.main {
+	margin-bottom: 24px;
+	background: #FFD88C;
+	border-style: inset;
+	padding: 24px 24px;
+
+	text-align: center;
+	font-size: 20px;
+	font-color: #612430;
+	display: flow-root;
+	
+	ul{
+	margin-left: 230px;
+	}
+	
+	#img1 {
+  	border: 5px solid #612430;
+	margin-top: 10px;
+	margin-right: 15px;
+	margin-bottom: 15px;
+	width: 30%;
+	height: auto;
+	float: left;
+	}
+
+	#img2 {
+  	border: 2px solid #612430;
+	margin-top: -100px;
+	margin-left: 4px;
+	width: 120x;
+	height: 120px;
+	float: right;
+	}
+	
+	#img3 {
+	border: 2px solid #612430;
+	position: center;
+	width: 120x;
+	height: 120px;
+	}
+	
+	#img4 {
+	float: right;
+	width: 10%;
+	height: auto;
+	}
+
+	#p1 {
+	font-size: 16px;
+	font-style: italic;
+	}
+
+	#h31 {
+	font-size: 24px;
+	font-family: "Bitcount Single";
+	font-style: italic;
+	color: #91B86B;
+	filter: drop-shadow(1px 2px 1px #612430);
+	}
+}
+
+div.gallery {
+  	display: flex;
+  	flex-wrap: wrap;
+  	justify-content: flex-start;
+	justify-content: center;
+}
+
+div.gallery-item {
+  	margin: 5px;
+  	border: 1px solid #ccc;
+  	width: calc(25% - 20px);
+}
+
+div.gallery-item:hover {
+  	border: 2px solid #777;
+}
+
+div.gallery-item img {
+  	width: 100%;
+  	height: auto;
+}
+
+div.gallery-item div.desc {
+  	padding: 15px;
+  	text-align: center;
+	color: white;
+}
+
+.footer {
+ 	padding: 24px;
+	text-align: center;
+	background: #91B86B;
+	font-size: 0.9rem;
+}
+
+@media only screen and (max-width: 768px) {
+  	div.gallery-item {
+    		width: calc(50% - 20px);
+  	}
+}
+
+@media only screen and (max-width: 480px) {
+  	div.gallery-item {
+    		width: calc(100% - 20px);
+  	}
+}
+	
+</style>
+</Head>
+
+<!--- BODY ---!>
+<body>
+<header>
+	<h1>! THE GALLERY !</h1>
+	<p>Come look at some pictures</p>
+</header>
+
+<!--- MAIN ---!>
+<div class="funthing">
+	<h2><b>What is This?</b></h2>
+</div>
+
+<div class="main">
+	<p>This is the section of my website where you can see various photos Lay has provided for me to show.</p>
+  	<audio controls preload="metadata">
+    		<source src="yoshisinstrumental.mp3" type="audio/mp3">
+  	</audio>
+</div>
+
+<!--- PICTURES ---!>
+<div class="gallery">
+
+<div class="gallery-item">
+  	<a target="_blank" href="jaspersleep.jpg"><img src="jaspersleep.jpg" alt="birdies" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="carride.jpg"><img src="carride.jpg" alt="Car Ride" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="toystore.jpg"><img src="toystore.jpg" alt="Toy Store" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="christmasfood.png"><img src="christmasfood.png" alt="Christmas Meal" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="beauty.png"><img src="beauty.png" alt="Kundasang View" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="photo1.jpg"><img src="photo1.jpg" alt="Boardwalk Cloudy View" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="dessert.jpg"><img src="dessert.jpg" alt="Us eating bingsu" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="dessert.jpg"><img src="walking.jpg" alt="Boardwalk Walk" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="SUPERYUMMY.jpg"><img src="SUPERYUMMY.jpg" alt="Yummy Thing" width="600" height="400"></a></div>
+
+<div class="gallery-item">
+  	<a target="_blank" href="superbaby.jpeg"><img src="superbaby.jpeg" alt="Hiyori Baby" width="600" height="400"></a></div>
+
+</div>
+
+<!--- MAIN ---!>
+<div class="main" style="background-color: #cf0000; color: white;">
+	<h1><a href="HOME.html" style="color: white;"><b>Go Back?</b></a></h1>
+</div>
+
+<!--- FOOTER ---!>
+<div class="footer">
+	<p>Built with HTML, CSS & JAVASCRIPT</p>
+	<script type="text/javascript">
+	document.write("Current Date is <b>"+ Date() + "</b>");
+	</script>
+</div>
+
+</body>
+</html>
